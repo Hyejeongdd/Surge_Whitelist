@@ -1,0 +1,197 @@
+# Walmart 海外业务（排除中国大陆）｜2026-11-27
+# 沿用原文件名以便替换。完整引用方式见下一行，将 Walmart 替换为实际策略名。
+# AND,((RULE-SET,Walmart-US.list),(NOT,((GEOIP,CN)))),Walmart
+# 市场与品牌 https://corporate.walmart.com/about/international/markets
+
+# 美国购物、会员及跨境平台。共用主域下按已知业务入口匹配
+DOMAIN,walmart.com
+DOMAIN,samsclub.com
+DOMAIN,identity.walmart.com
+DOMAIN,identity.samsclub.com
+DOMAIN,help.walmart.com
+DOMAIN,help.samsclub.com
+DOMAIN,tap.walmart.com
+DOMAIN,beacon.walmart.com
+DOMAIN,beacon.samsclub.com
+DOMAIN,securedataweb.walmart.com
+DOMAIN,receipts-query.edge.walmart.com
+DOMAIN,inhome.walmart.com
+DOMAIN,b.wal.co
+DOMAIN,i5.wal.co
+DOMAIN,walmart.onelink.me
+DOMAIN,corporate.walmart.com
+DOMAIN,corporate.samsclub.com
+DOMAIN,stock.walmart.com
+DOMAIN,careers.walmart.com
+DOMAIN,one.walmart.com
+
+# 购物站、卖家平台、开发者接口与资源
+DOMAIN-SUFFIX,www.walmart.com
+DOMAIN-SUFFIX,www.samsclub.com
+DOMAIN-SUFFIX,business.walmart.com
+DOMAIN-SUFFIX,marketplace.walmart.com
+DOMAIN-SUFFIX,seller.walmart.com
+DOMAIN-SUFFIX,developer.walmart.com
+DOMAIN-SUFFIX,developer.api.walmart.com
+DOMAIN-SUFFIX,developer.api.us.walmart.com
+DOMAIN-SUFFIX,developer.api.us2.walmart.com
+DOMAIN-SUFFIX,walmartapis.com
+DOMAIN-SUFFIX,walmartimages.com
+DOMAIN-SUFFIX,samsclubimages.com
+DOMAIN-SUFFIX,walmart.io
+DOMAIN-SUFFIX,walmartplus.com
+DOMAIN-SUFFIX,sparkdriverapp.com
+DOMAIN-SUFFIX,samsclubconnect.com
+DOMAIN-SUFFIX,walmartconnect.com
+DOMAIN-SUFFIX,walmartgolocal.com
+DOMAIN-SUFFIX,walmartdataventures.com
+DOMAIN-SUFFIX,walmart.org
+DOMAIN-SUFFIX,walmartethics.com
+DOMAIN-SUFFIX,walmartmuseum.com
+
+# 波多黎各、加拿大、墨西哥
+DOMAIN-SUFFIX,walmartpr.com
+DOMAIN-SUFFIX,walmart.ca
+DOMAIN-SUFFIX,walmartcanada.ca
+DOMAIN-SUFFIX,walmartimages.ca
+DOMAIN-SUFFIX,walmartphotocentre.ca
+DOMAIN-SUFFIX,walmartconnect.ca
+DOMAIN-SUFFIX,sparkdriverapp.ca
+DOMAIN-SUFFIX,walmart.com.mx
+DOMAIN-SUFFIX,walmartimages.com.mx
+DOMAIN-SUFFIX,walmartmexico.com
+DOMAIN-SUFFIX,walmex.mx
+DOMAIN-SUFFIX,bodegaaurrera.com.mx
+DOMAIN-SUFFIX,sams.com.mx
+
+# 中美洲各地的 Walmart 与本地零售品牌
+DOMAIN-SUFFIX,walmartcentroamerica.com
+DOMAIN-SUFFIX,walmart.co.cr
+DOMAIN-SUFFIX,masxmenos.cr
+DOMAIN-SUFFIX,maxipali.co.cr
+DOMAIN-SUFFIX,walmart.com.gt
+DOMAIN-SUFFIX,paiz.com.gt
+DOMAIN-SUFFIX,maxidespensa.com.gt
+DOMAIN-SUFFIX,walmart.com.sv
+DOMAIN-SUFFIX,ladespensadedonjuan.com.sv
+DOMAIN-SUFFIX,maxidespensa.com.sv
+DOMAIN-SUFFIX,walmart.com.hn
+DOMAIN-SUFFIX,paiz.com.hn
+DOMAIN-SUFFIX,maxidespensa.com.hn
+DOMAIN-SUFFIX,walmart.com.ni
+DOMAIN-SUFFIX,launion.com.ni
+DOMAIN-SUFFIX,maxipali.com.ni
+
+# 门店在共享服务商上的专用主机
+DOMAIN,shopperwalmart.azureedge.net
+DOMAIN,walmartcr.vtexassets.com
+DOMAIN,walmartgt.vtexassets.com
+DOMAIN,walmartsv.vtexassets.com
+DOMAIN,walmarthn.vtexassets.com
+DOMAIN,walmartni.vtexassets.com
+DOMAIN,supermxmcr.vtexassets.com
+DOMAIN,paizgt.vtexassets.com
+DOMAIN,paizhn.vtexassets.com
+DOMAIN,despensasv.vtexassets.com
+DOMAIN,launionni.vtexassets.com
+DOMAIN,bodegacr.vtexassets.com
+DOMAIN,bodegagt.vtexassets.com
+DOMAIN,bodegasv.vtexassets.com
+DOMAIN,walmartgt.myvtex.com
+DOMAIN,walmartgt.vtexcommercestable.com.br
+DOMAIN,walmartgt.vtexcommercebeta.com.br
+
+# 智利
+DOMAIN-SUFFIX,walmartchile.cl
+DOMAIN-SUFFIX,somoswalmartchile.cl
+DOMAIN-SUFFIX,lider.cl
+DOMAIN-SUFFIX,acuenta.cl
+DOMAIN-SUFFIX,centralmayorista.cl
+
+# 印度业务，包括 Flipkart、Myntra 和 PhonePe
+DOMAIN-SUFFIX,flipkart.com
+DOMAIN-SUFFIX,flipkart.net
+DOMAIN-SUFFIX,flipkartcareers.com
+DOMAIN-SUFFIX,flixcart.com
+DOMAIN-SUFFIX,myntra.com
+DOMAIN-SUFFIX,phonepe.com
+DOMAIN-SUFFIX,phonepeappstore.com
+DOMAIN-SUFFIX,phonepeinvest.com
+DOMAIN-SUFFIX,phonepeethics.com
+DOMAIN-SUFFIX,indusappstore.com
+DOMAIN-SUFFIX,pincode.com
+
+# 南部非洲的 Walmart、Massmart 与区域零售品牌
+DOMAIN-SUFFIX,walmart.co.za
+DOMAIN-SUFFIX,massmart.co.za
+DOMAIN-SUFFIX,makro.co.za
+DOMAIN-SUFFIX,game.co.za
+DOMAIN-SUFFIX,builders.co.za
+DOMAIN-SUFFIX,shieldonline.co.za
+DOMAIN-SUFFIX,game.co.bw
+DOMAIN-SUFFIX,game.co.mz
+DOMAIN-SUFFIX,game.co.na
+DOMAIN-SUFFIX,game.co.ls
+DOMAIN-SUFFIX,game.co.zm
+DOMAIN-SUFFIX,game.co.mw
+
+# IP 源自 RIPE RIS 在 2026-11-27 00:00 UTC 观测到的公开路由。
+# https://stat.ripe.net/docs/data-api/api-endpoints/announced-prefixes.html
+# 授权网络识别依据 https://ftp.ripe.net/ripe/asnames/asn.txt
+# 已扣除中国大陆四个 Walmart 网络的公告范围，以及 IPdeny CN IPv4 / IPv6 清单中的重叠部分。
+# https://www.ipdeny.com/ipblocks/
+# 已合并等价 CIDR；本次筛选后的公告均为 IPv4。
+IP-CIDR,63.79.88.0/22,no-resolve
+IP-CIDR,65.155.135.0/24,no-resolve
+IP-CIDR,103.4.253.0/24,no-resolve
+IP-CIDR,103.4.255.0/24,no-resolve
+IP-CIDR,103.116.32.0/23,no-resolve
+IP-CIDR,103.158.254.0/23,no-resolve
+IP-CIDR,103.243.32.0/23,no-resolve
+IP-CIDR,146.132.0.0/16,no-resolve
+IP-CIDR,148.250.124.0/22,no-resolve
+IP-CIDR,156.84.0.0/14,no-resolve
+IP-CIDR,156.88.0.0/16,no-resolve
+IP-CIDR,156.89.160.0/24,no-resolve
+IP-CIDR,156.89.192.0/18,no-resolve
+IP-CIDR,156.90.0.0/15,no-resolve
+IP-CIDR,156.92.0.0/16,no-resolve
+IP-CIDR,156.93.194.0/23,no-resolve
+IP-CIDR,156.93.196.0/23,no-resolve
+IP-CIDR,156.93.202.0/23,no-resolve
+IP-CIDR,156.93.228.0/24,no-resolve
+IP-CIDR,156.93.230.0/24,no-resolve
+IP-CIDR,156.93.232.0/24,no-resolve
+IP-CIDR,156.93.234.0/24,no-resolve
+IP-CIDR,156.93.240.0/24,no-resolve
+IP-CIDR,156.93.242.0/24,no-resolve
+IP-CIDR,156.93.244.0/24,no-resolve
+IP-CIDR,156.93.246.0/24,no-resolve
+IP-CIDR,156.93.248.0/24,no-resolve
+IP-CIDR,156.93.250.0/24,no-resolve
+IP-CIDR,156.93.252.0/24,no-resolve
+IP-CIDR,156.93.254.0/24,no-resolve
+IP-CIDR,156.94.0.0/15,no-resolve
+IP-CIDR,161.163.8.0/21,no-resolve
+IP-CIDR,161.163.16.0/21,no-resolve
+IP-CIDR,161.163.24.0/22,no-resolve
+IP-CIDR,161.163.30.0/23,no-resolve
+IP-CIDR,161.163.32.0/19,no-resolve
+IP-CIDR,161.163.64.0/18,no-resolve
+IP-CIDR,161.163.128.0/17,no-resolve
+IP-CIDR,161.164.0.0/15,no-resolve
+IP-CIDR,161.166.0.0/16,no-resolve
+IP-CIDR,161.167.142.0/24,no-resolve
+IP-CIDR,161.167.224.0/19,no-resolve
+IP-CIDR,161.168.0.0/15,no-resolve
+IP-CIDR,161.170.118.0/23,no-resolve
+IP-CIDR,161.170.122.0/23,no-resolve
+IP-CIDR,161.170.196.0/24,no-resolve
+IP-CIDR,161.170.232.0/23,no-resolve
+IP-CIDR,161.171.0.0/16,no-resolve
+IP-CIDR,161.172.0.0/14,no-resolve
+IP-CIDR,161.176.0.0/15,no-resolve
+IP-CIDR,163.53.76.0/23,no-resolve
+IP-CIDR,184.185.65.0/24,no-resolve
+IP-CIDR,207.164.252.0/23,no-resolve
+IP-CIDR,216.207.42.0/24,no-resolve
